@@ -1,0 +1,42 @@
+{
+  "name": "meeting-clerk",
+  "version": "1.0.0",
+  "description": "Install the Meeting Clerk skills for Claude. Saves the Gemini notes and transcript of a Google Meet meeting, reads every line, and files notes you approved. Includes class-recap for classes and workshops.",
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "claude-code",
+    "meetings",
+    "meeting-notes",
+    "google-meet",
+    "gemini",
+    "transcript",
+    "google-calendar",
+    "google-drive",
+    "workshop",
+    "recap"
+  ],
+  "author": "Zain Hasan",
+  "license": "MIT",
+  "bin": {
+    "meeting-clerk": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "profile.example.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jainulabudeenm/meeting-clerk.git"
+  },
+  "homepage": "https://github.com/jainulabudeenm/meeting-clerk#readme",
+  "bugs": {
+    "url": "https://github.com/jainulabudeenm/meeting-clerk/issues"
+  }
+}

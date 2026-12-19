@@ -1,0 +1,9 @@
+{
+  "name": "meeting-clerk",
+  "version": "1.0.0",
+  "description": "Two skills for the hour after a Google Meet meeting. meeting-clerk pulls the Gemini notes and transcript, freezes them, reads every line, shows you what it understood and files the notes you approve. class-recap does the same for one session of a class or workshop, and drafts the recap for your group without posting it.",
+  "author": {
+    "name": "Zain",
+    "url": "https://github.com/jainulabudeenm"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "meeting-clerk",
+  "description": "Saves the full record of a Google Meet meeting and files notes you approved.",
+  "owner": {
+    "name": "Zain",
+    "url": "https://github.com/jainulabudeenm"
+  },
+  "plugins": [
+    {
+      "name": "meeting-clerk",
+      "description": "Finds the meeting in Google Calendar, saves the Gemini notes and transcript, reads every line, and files notes only after you say yes. Plus class-recap for a class or workshop: an honest outcome record and a recap drafted for your group, never posted unasked.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
